@@ -1,1 +1,1 @@
-# student-performance-prediction
+# student-perfomance-prediction
